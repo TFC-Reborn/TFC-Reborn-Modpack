@@ -30,6 +30,21 @@ Pull requests, bug reports, balance suggestions, compatibility fixes, documentat
 
 TFC Reborn is a community project at heart, and any contribution that helps make the pack better is appreciated.
 
+## License
+
+Copyright (C) 2026 xXjudeXx
+
+Original content developed for TFC Reborn is licensed
+under the GNU General Public License v3.0.
+
+You may redistribute and modify this content under
+the terms of the GNU GPL v3.0.
+
+Third-party assets retain their respective licences
+and copyright ownership.
+
+See the Credits and Attributions section for details.
+
 # Credits and Attributions
 
 Third-party assets retain their respective copyright and licensing terms. Modifications made for TFC Reborn do not imply ownership of the original assets. The licences applicable to these assets are separate from the licence governing TFC Reborn's original content.

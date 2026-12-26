@@ -1130,8 +1130,8 @@ global.metals = {
 
         nugget: null,
         plate: "tfcreborn:metal/plate/cast_iron",
-        gear: null,
-        gear_half: null,
+        gear: "tfcreborn:metal/gear/cast_iron",
+        gear_half: "tfcreborn:metal/gear/half/cast_iron",
         wire: null,
         rod: "tfc:metal/rod/cast_iron",
         dust: null,

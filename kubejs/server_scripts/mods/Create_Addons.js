@@ -81,12 +81,6 @@ ServerEvents.recipes((event) => {
     event.remove({ id: "createdieselgenerators:distillation/crude_oil" });
     event.remove({ id: "createaddition:compat/immersiveengineering/item_application/kiln_brick_using_deployer" });
     event.remove({ id: "createaddition:compat/immersiveengineering/item_application/kiln_brick" });
-    event.remove({ id: "steampowered:bronze_cogwheel" });
-    event.remove({ id: "steampowered:bronze_large_cogwheel" });
-    event.remove({ id: "steampowered:cast_iron_cogwheel" });
-    event.remove({ id: "steampowered:cast_iron_large_cogwheel" });
-    event.remove({ id: "steampowered:steel_cogwheel" });
-    event.remove({ id: "steampowered:steel_large_cogwheel" });
     event.remove({ id: "steampowered:brass_flywheel" });
     event.remove({ id: "steampowered:furnace_engine" });
     event.remove({ id: "steampowered:alternator" });
@@ -839,6 +833,7 @@ ServerEvents.recipes((event) => {
         }
     });
 
+    // Copper Circuit
     event.remove({ id: "create_new_age:deploying/copper_circuit" });
     event.custom({
         type: "create:deploying",
@@ -855,5 +850,47 @@ ServerEvents.recipes((event) => {
                 item: "create_new_age:copper_circuit"
             }
         ]
+    });
+
+    // Bronze Cogwheel
+    event.remove({ id: "steampowered:bronze_cogwheel" });
+    event.shaped(Item.of("steampowered:bronze_cogwheel", 4), [" S ", "SGS", " S "], {
+        S: "create:shaft",
+        G: "#forge:gears/bronze"
+    });
+
+    // Bronze Large Cogwheel
+    event.remove({ id: "steampowered:bronze_large_cogwheel" });
+    event.shaped(Item.of("steampowered:bronze_large_cogwheel", 4), [" S ", "SGS", " S "], {
+        S: "steampowered:bronze_cogwheel",
+        G: "#forge:gears/bronze"
+    });
+
+    // Cast Iron Cogwheel
+    event.remove({ id: "steampowered:cast_iron_cogwheel" });
+    event.shaped(Item.of("steampowered:cast_iron_cogwheel", 4), [" S ", "SGS", " S "], {
+        S: "create:shaft",
+        G: "#forge:gears/cast_iron"
+    });
+
+    // Cast Iron Large Cogwheel
+    event.remove({ id: "steampowered:cast_iron_large_cogwheel" });
+    event.shaped(Item.of("steampowered:cast_iron_large_cogwheel", 4), [" S ", "SGS", " S "], {
+        S: "steampowered:cast_iron_cogwheel",
+        G: "#forge:gears/cast_iron"
+    });
+
+    // Steel Cogwheel
+    event.remove({ id: "steampowered:steel_cogwheel" });
+    event.shaped(Item.of("steampowered:steel_cogwheel", 4), [" S ", "SGS", " S "], {
+        S: "create:shaft",
+        G: "#forge:gears/steel"
+    });
+
+    // Steel Large Cogwheel
+    event.remove({ id: "steampowered:steel_large_cogwheel" });
+    event.shaped(Item.of("steampowered:steel_large_cogwheel", 4), [" S ", "SGS", " S "], {
+        S: "steampowered:steel_cogwheel",
+        G: "#forge:gears/steel"
     });
 });

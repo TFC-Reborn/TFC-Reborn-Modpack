@@ -24,10 +24,4 @@ StartupEvents.registry("item", (event) => {
         .translationKey("tfcreborn:item/slag_glass_batch")
         .tag("tfc:glass_batches")
         .tag("tfc:glass_batches_not_tier_1");
-
-    // Glass Insulator
-    event
-        .create("tfcreborn:glass_insulator")
-        .texture("tfcreborn:item/glass_insulator")
-        .translationKey("tfcreborn:item/glass_insulator");
 });

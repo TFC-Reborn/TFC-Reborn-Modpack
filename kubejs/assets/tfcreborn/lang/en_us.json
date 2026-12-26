@@ -159,14 +159,11 @@
     "item.tfcreborn.lv_capacitor_bank": "LV MLCC Capacitor Bank",
     "item.tfcreborn.mv_capacitor_bank": "MV MLCC Capacitor Bank",
     "item.tfcreborn.hv_capacitor_bank": "HV MLCC Capacitor Bank",
-    "item.tfcreborn.glass_insulator": "Glass Insulator",
 
     "item.tfcreborn.ceramic.unfired_refractory_brick": "Unfired Refractory Brick",
     "item.tfcreborn.ceramic.refractory_brick": "Refractory Brick",
     "item.tfcreborn.ceramic.unfired_ceramic_plate": "Unfired Ceramic Plate",
     "item.tfcreborn.ceramic.ceramic_plate": "Ceramic Plate",
-    "item.tfcreborn.ceramic.unfired_ceramic_insulator": "Unfired Ceramic Insulator",
-    "item.tfcreborn.ceramic.ceramic_insulator": "Ceramic Insulator",
 
     "item.tfcreborn.powder.obsidian": "Obsidian Powder",
     "item.tfcreborn.powder.wood": "Sawdust",

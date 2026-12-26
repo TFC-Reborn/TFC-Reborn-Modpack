@@ -25,16 +25,4 @@ StartupEvents.registry("item", (event) => {
         .create("tfcreborn:ceramic/ceramic_plate")
         .texture("tfcreborn:item/ceramic_plate")
         .translationKey("tfcreborn:item/ceramic_plate");
-
-    // Unfired Insulator
-    event
-        .create("tfcreborn:ceramic/unfired_ceramic_insulator")
-        .texture("tfcreborn:item/ceramic/unfired_ceramic_insulator")
-        .translationKey("tfcreborn:item/ceramic/unfired_ceramic_insulator");
-
-    // Insulator
-    event
-        .create("tfcreborn:ceramic/ceramic_insulator")
-        .texture("tfcreborn:item/ceramic/ceramic_insulator")
-        .translationKey("tfcreborn:item/ceramic/ceramic_insulator");
 });

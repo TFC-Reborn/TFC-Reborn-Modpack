@@ -9,4 +9,6 @@ StartupEvents.modifyCreativeTab("kubejs:tab", (event) => {
     event.add("tfcreborn:ceramic/unfired_ceramic_insulator");
     event.add("tfcreborn:ceramic/ceramic_insulator");
     event.add("tfcreborn:glass_insulator");
+    event.add("tfcreborn:mold_brick");
+    event.add("tfcreborn:mold_pipe_frame");
 });

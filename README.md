@@ -15,6 +15,7 @@ TFC Reborn rebalances and integrates a wide range of mods, creating a cohesive p
 - Custom assets, models, and textures
 - Reworked resource processing chains
 - Long-term progression designed around meaningful technological advancement
+  
 ## Maintainer
 
 Developed and maintained by **xXjudeXx**
@@ -31,7 +32,7 @@ TFC Reborn is a community project at heart, and any contribution that helps make
 
 # Credits and Attributions
 
-This modpack contains modified assets, data, and integration content derived from several open-source Minecraft projects. All original rights remain with their respective authors and contributors.
+Third-party assets retain their respective copyright and licensing terms. Modifications made for TFC Reborn do not imply ownership of the original assets. The licences applicable to these assets are separate from the licence governing TFC Reborn's original content.
 
 ## TerraFirmaCraft
 **Assets Used:** Textures (modified)  
@@ -57,6 +58,7 @@ Project Page: https://www.curseforge.com/minecraft/mc-mods/tfc-debark
 
 ## Botania
 **Assets Used:** Textures (modified)  
+**Licence:** Botania License
 **Original Author:** Vazkii
 
 Certain textures are modified versions of Botania assets and are used for integration purposes.
@@ -77,7 +79,8 @@ Repository: https://github.com/Shadows-of-Fire/Apotheosis
 ---
 
 ## Immersive Engineering
-**Assets Used:** Models, textures, and structure data (modified)  
+**Assets Used:** Models, textures, and structure data (modified)
+**Licence:** Blu's License of Common Sense  
 **Original Authors:** BluSunrize and contributors
 
 Modified versions of Immersive Engineering assets are used for custom integration content.
@@ -87,8 +90,8 @@ Repository: https://github.com/BluSunrize/ImmersiveEngineering
 ---
 
 ## Immersive Technology
-**Assets Used:** Models and textures (modified)  
-**Licence:** GNU GPL v3  
+**Assets Used:** Models, textures and structure data (modified)  
+**Licence:** GNU LGPL v3.0  
 **Original Authors:** Immersive Technology Team and contributors
 
 Assets derived from Immersive Technology have been modified and incorporated into custom integration content.
@@ -98,7 +101,8 @@ Repository: https://github.com/tgstyle/MCT-Immersive-Technology
 ---
 
 ## Railcraft Reborn
-**Assets Used:** Textures (modified)  
+**Assets Used:** Textures (modified)
+**Licence:** Railcraft Reborn Mod License
 **Original Authors:** Railcraft Reborn Team
 
 Modified Railcraft Reborn textures are used solely for inter-mod integration purposes in accordance with the project's licence.
@@ -108,9 +112,12 @@ Repository: https://github.com/railcraft-reborn/railcraft
 ---
 
 ## Forestry Community Edition
-**Assets Used:** Textures (modified)  
+**Assets Used:** Textures (modified)
+**Licence:** GNU LGPL v3.0 
 **Original Authors:** Forestry Community Edition contributors
 
-Modified Forestry Community Edition textures are included for integration purposes.
+Modified Forestry Community Edition textures are included
+for integration purposes. These modified assets remain
+licensed under GNU LGPL v3
 
 Repository: https://github.com/thedarkcolour/ForestryCE

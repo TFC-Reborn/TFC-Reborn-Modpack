@@ -74,7 +74,7 @@ Project Page: https://www.curseforge.com/minecraft/mc-mods/tfc-debark
 ## Botania
 **Assets Used:** Textures (modified)  
 **Licence:** Botania License
-**Original Author:** Vazkii
+**Original Author:** Vazkii  
 
 Certain textures are modified versions of Botania assets and are used for integration purposes.
 
@@ -87,8 +87,8 @@ Repository: https://github.com/VazkiiMods/Botania
 ## Apotheosis
 **Assets Used:** Datapack definitions (modified)  
 **Licence:** MIT  
-**Asset Licence:** All Rights Reserved
-**Original Author:** Brennan Ward
+**Asset Licence:** All Rights Reserved  
+**Original Author:** Brennan Ward  
 
 Some datapack configurations are adapted from Apotheosis.
 
@@ -99,9 +99,9 @@ Repository: https://github.com/Shadows-of-Fire/Apotheosis
 ---
 
 ## Immersive Engineering
-**Assets Used:** Textures, and structure data (modified)
+**Assets Used:** Textures, and structure data (modified)  
 **Licence:** Blu's License of Common Sense  
-**Original Authors:** BluSunrize and contributors
+**Original Authors:** BluSunrize and contributors  
 
 Modified versions of Immersive Engineering assets are used for custom integration content.
 
@@ -110,9 +110,9 @@ Repository: https://github.com/BluSunrize/ImmersiveEngineering
 ---
 
 ## Immersive Petroleum
-**Assets Used:** structure data (modified)
-**Licence:** All Rights Reserved
-**Original Authors:** Flaxbeard, TwistedGate and contributors
+**Assets Used:** structure data (modified)  
+**Licence:** All Rights Reserved  
+**Original Authors:** Flaxbeard, TwistedGate and contributors  
 
 Modified versions of Immersive Petroleum assets are used for custom integration content.
 
@@ -125,8 +125,8 @@ Repository: https://github.com/TwistedGate/ImmersivePetroleum
 ## Immersive Technology
 **Assets Used:** Textures and structure data (modified)  
 **Licence:** GNU LGPL v3.0  
-**Asset Licence:** All Rights Reserved
-**Original Authors:** Immersive Technology Team and contributors
+**Asset Licence:** All Rights Reserved  
+**Original Authors:** Immersive Technology Team and contributors  
 
 Assets derived from Immersive Technology have been modified and incorporated into custom integration content.
 
@@ -137,9 +137,9 @@ Repository: https://github.com/tgstyle/MCT-Immersive-Technology
 ---
 
 ## Railcraft Reborn
-**Assets Used:** Textures (modified)
-**Licence:** Railcraft Reborn Mod License
-**Original Authors:** Railcraft Reborn Team
+**Assets Used:** Textures (modified)  
+**Licence:** Railcraft Reborn Mod License  
+**Original Authors:** Railcraft Reborn Team  
 
 Modified Railcraft Reborn textures are used solely for inter-mod integration purposes in accordance with the project's licence.
 
@@ -148,9 +148,9 @@ Repository: https://github.com/railcraft-reborn/railcraft
 ---
 
 ## Forestry Community Edition
-**Assets Used:** Textures (modified)
-**Licence:** GNU LGPL v3.0 
-**Original Authors:** Forestry Community Edition contributors
+**Assets Used:** Textures (modified)  
+**Licence:** GNU LGPL v3.0  
+**Original Authors:** Forestry Community Edition contributors  
 
 Modified Forestry Community Edition textures are included
 for integration purposes. These modified assets remain

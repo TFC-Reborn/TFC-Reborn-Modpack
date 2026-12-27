@@ -137,7 +137,7 @@ ServerEvents.recipes((event) => {
         time: 100,
         liquid: {
             Amount: 4000,
-            FluidName: "immersiveengineering:creosote"
+            FluidName: "railcraft:creosote"
         },
         recipe: {
             type: "minecraft:crafting_shaped",

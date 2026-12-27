@@ -1170,21 +1170,22 @@ ServerEvents.recipes((event) => {
     // Potion Base
     // The base for all potions
     event.custom({
-        type: "tfc:barrel_instant",
-        input_item: {
-            ingredient: {
-                item: "minecraft:blaze_powder"
-            }
-        },
-        input_fluid: {
+        type: "tfc:barrel_instant_fluid",
+        primary_fluid: {
             ingredient: {
                 fluid: "tfc:salt_water"
             },
-            amount: 1000
+            amount: 9
+        },
+        added_fluid: {
+            ingredient: {
+                fluid: "necromancy:blood"
+            },
+            amount: 1
         },
         output_fluid: {
             fluid: "tfcreborn:potion/minecraft/water",
-            amount: 100
+            amount: 10
         }
     });
 

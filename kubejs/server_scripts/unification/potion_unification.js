@@ -42,6 +42,11 @@ ServerEvents.recipes((event) => {
             const ingredient = JSON.parse(recipe.inputItem().toJson().toString());
             const path = outputKey.getPath();
 
+            // Determine fluid ratios based on the input potion
+            const inputPath = inputKey.getPath();
+            const inputAmount = ["awkward", "thick", "mundane", "water"].includes(inputPath) ? 1000 : 100;
+            const outputAmount = 100;
+
             let recipeId;
 
             if (path.startsWith("extra_long_")) {
@@ -55,10 +60,11 @@ ServerEvents.recipes((event) => {
             }
 
             let count = recipeCounts.get(recipeId) ?? 0;
-            // Uncomment to see recipe ids
-            // in server logs
+
+            // Uncomment to see recipe ids in server logs
             // const id = `${recipeId}_${count++}`;
             // console.log(`[POTION RECIPE] ${id}`);
+
             event
                 .custom({
                     type: "tfc:barrel_sealed",
@@ -70,15 +76,16 @@ ServerEvents.recipes((event) => {
                         ingredient: {
                             fluid: inputFluid
                         },
-                        amount: 300
+                        amount: inputAmount
                     },
                     output_fluid: {
                         fluid: outputFluid,
-                        amount: 300
+                        amount: outputAmount
                     },
                     duration: 24000
                 })
                 .id(`${recipeId}_${count++}`);
+
             recipeCounts.set(recipeId, count);
 
             // Bulk Fermenting Potions
@@ -87,7 +94,7 @@ ServerEvents.recipes((event) => {
                 ingredients: [
                     {
                         fluid: inputFluid,
-                        amount: 300
+                        amount: inputAmount
                     },
                     ingredient
                 ],
@@ -95,7 +102,7 @@ ServerEvents.recipes((event) => {
                 results: [
                     {
                         fluid: outputFluid,
-                        amount: 300
+                        amount: outputAmount
                     }
                 ]
             });

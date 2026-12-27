@@ -78,6 +78,8 @@ Project Page: https://www.curseforge.com/minecraft/mc-mods/tfc-debark
 
 Certain textures are modified versions of Botania assets and are used for integration purposes.
 
+Assets Modified: https://github.com/TFC-Reborn/TFC-Reborn-Modpack/blob/main/permissions/botania.png
+
 Repository: https://github.com/VazkiiMods/Botania
 
 ---
@@ -85,9 +87,12 @@ Repository: https://github.com/VazkiiMods/Botania
 ## Apotheosis
 **Assets Used:** Datapack definitions (modified)  
 **Licence:** MIT  
+**Asset Licence:** All Rights Reserved
 **Original Author:** Brennan Ward
 
 Some datapack configurations are adapted from Apotheosis.
+
+Permissions: https://github.com/TFC-Reborn/TFC-Reborn-Modpack/blob/main/permissions/apotheosis.png
 
 Repository: https://github.com/Shadows-of-Fire/Apotheosis
 
@@ -104,9 +109,23 @@ Repository: https://github.com/BluSunrize/ImmersiveEngineering
 
 ---
 
+## Immersive Petroleum
+**Assets Used:** structure data (modified)
+**Licence:** All Rights Reserved
+**Original Authors:** Flaxbeard, TwistedGate and contributors
+
+Modified versions of Immersive Petroleum assets are used for custom integration content.
+
+Permissions: https://github.com/TFC-Reborn/TFC-Reborn-Modpack/blob/main/permissions/immersive_petroleum.png
+
+Repository: https://github.com/TwistedGate/ImmersivePetroleum
+
+---
+
 ## Immersive Technology
 **Assets Used:** Textures and structure data (modified)  
 **Licence:** GNU LGPL v3.0  
+**Asset Licence:** All Rights Reserved
 **Original Authors:** Immersive Technology Team and contributors
 
 Assets derived from Immersive Technology have been modified and incorporated into custom integration content.

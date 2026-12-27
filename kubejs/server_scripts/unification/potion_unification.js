@@ -44,8 +44,9 @@ ServerEvents.recipes((event) => {
 
             // Determine fluid ratios based on the input potion
             const inputPath = inputKey.getPath();
+            const outputPath = outputKey.getPath();
             const inputAmount = ["awkward", "thick", "mundane", "water"].includes(inputPath) ? 1000 : 100;
-            const outputAmount = 100;
+            const outputAmount = ["awkward", "thick", "mundane"].includes(outputPath) ? 1000 : 100;
 
             let recipeId;
 

@@ -15,7 +15,6 @@ TFCEvents.data((event) => {
     event.itemHeat("tfcreborn:ceramic/unfired_refractory_brick", 0.8, null, null);
 
     // Unfired Ceramics
-    event.itemHeat("tfcreborn:ceramic/unfired_ceramic_insulator", 2.332, null, null);
     event.itemHeat("tfcreborn:ceramic/unfired_ceramic_plate", 2.332, null, null);
 
     // Pipe Frame
@@ -212,40 +211,6 @@ ServerEvents.recipes((event) => {
         ])
         .damageIngredient("#tfc:hammers");
 
-    // Unfired Ceramic Insulator
-    event.custom({
-        type: "tfc:knapping",
-        knapping_type: "tfc:clay",
-        pattern: [" XXX ", "XXXXX", " XXX ", "XXXXX", " XXX "],
-        result: {
-            item: "tfcreborn:ceramic/unfired_ceramic_insulator"
-        }
-    });
-
-    // Ceramic Insulator
-    event.custom({
-        type: "tfc:heating",
-        ingredient: {
-            item: "tfcreborn:ceramic/unfired_ceramic_insulator"
-        },
-        result_item: {
-            item: "tfcreborn:ceramic/ceramic_insulator"
-        },
-        temperature: 1399
-    });
-
-    // Glass Insulator
-    event.custom({
-        type: "tfc:glassworking",
-        operations: ["iron", "stretch", "pinch", "stretch", "pinch", "saw"],
-        batch: {
-            tag: "tfc:glass_batches"
-        },
-        result: {
-            item: "tfcreborn:glass_insulator"
-        }
-    });
-
     // Quicklime
     event.custom({
         type: "tfc:heating",
@@ -271,7 +236,7 @@ ServerEvents.recipes((event) => {
                 tag: "minecraft:logs"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/wood",
             count: 8
@@ -300,7 +265,7 @@ ServerEvents.recipes((event) => {
                 tag: "bsa:rock/loose"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/cobblestone",
             count: 8
@@ -341,7 +306,7 @@ ServerEvents.recipes((event) => {
                 tag: "tfcreborn:knapping/quartz"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/quartz",
             count: 8
@@ -370,7 +335,7 @@ ServerEvents.recipes((event) => {
                 tag: "forge:double_ingots/wrought_iron"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/iron",
             count: 8
@@ -400,7 +365,7 @@ ServerEvents.recipes((event) => {
                 tag: "forge:double_ingots/gold"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/gold",
             count: 8
@@ -426,7 +391,7 @@ ServerEvents.recipes((event) => {
                 tag: "forge:storage_blocks/clay"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/clay",
             count: 8
@@ -455,7 +420,7 @@ ServerEvents.recipes((event) => {
                 tag: "tfcreborn:knapping/sandstone"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/sandstone",
             count: 8
@@ -484,7 +449,7 @@ ServerEvents.recipes((event) => {
                 tag: "bsa:knapping/obsidian"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/obsidian",
             count: 8
@@ -513,7 +478,7 @@ ServerEvents.recipes((event) => {
                 tag: "bsa:knapping/diamond"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/diamond",
             count: 8
@@ -542,7 +507,7 @@ ServerEvents.recipes((event) => {
                 tag: "tfcreborn:knapping/lapis"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/lapis",
             count: 8
@@ -571,7 +536,7 @@ ServerEvents.recipes((event) => {
                 tag: "bsa:knapping/emerald"
             }
         },
-        mold: "tfcreborn:mold_pipe_frame",
+        mold: "tfc_ie_addon:mold_pipe_frame",
         result: {
             item: "tfcreborn:pipe_frame/emerald",
             count: 8
@@ -903,7 +868,7 @@ ServerEvents.recipes((event) => {
     });
     tfc.heating("tfcreborn:metal/grafter_head/bronze", 950).resultFluid(Fluid.of("tfc:metal/bronze", 100));
 
-    // Glass Insulator
+    // Pipette Tube
     event.custom({
         type: "tfc:glassworking",
         operations: ["blow", "pinch", "stretch", "saw"],
@@ -912,46 +877,6 @@ ServerEvents.recipes((event) => {
         },
         result: {
             item: "tfcreborn:pipette_tube"
-        }
-    });
-
-    // Metal Press Mold: Brick
-    event.custom({
-        type: "immersiveengineering:blueprint",
-        inputs: [
-            {
-                count: 3,
-                base_ingredient: {
-                    tag: "forge:plates/steel"
-                }
-            },
-            {
-                item: "immersiveengineering:wirecutter"
-            }
-        ],
-        category: "molds",
-        result: {
-            item: "tfcreborn:mold_brick"
-        }
-    });
-
-    // Metal Press Mold: Pipe Frame
-    event.custom({
-        type: "immersiveengineering:blueprint",
-        inputs: [
-            {
-                count: 3,
-                base_ingredient: {
-                    tag: "forge:plates/steel"
-                }
-            },
-            {
-                item: "immersiveengineering:wirecutter"
-            }
-        ],
-        category: "molds",
-        result: {
-            item: "tfcreborn:mold_pipe_frame"
         }
     });
 

@@ -222,7 +222,7 @@ global.simpleBrickRecipe = function (event, input, output, toRemove) {
         input: {
             base_ingredient: ingredient
         },
-        mold: "tfcreborn:mold_brick",
+        mold: "tfc_ie_addon:mold_brick",
         result: {
             item: output
         }

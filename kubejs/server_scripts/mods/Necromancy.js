@@ -1,6 +1,5 @@
 ServerEvents.recipes((event) => {
     // Recipe Removal
-    event.remove({ id: "necromancy:jars_of_blood" });
     event.remove({ id: "necromancy:bucket_of_blood" });
 
     // Bone Needle
@@ -104,4 +103,24 @@ ServerEvents.recipes((event) => {
     global.simpleSqueezerRecipe(event, "necromancy:heart", null, "necromancy:blood", null, 25);
     global.simpleSqueezerRecipe(event, "necromancy:muscle", null, "necromancy:blood", null, 25);
     global.simpleSqueezerRecipe(event, "necromancy:lungs", null, "necromancy:blood", null, 100);
+
+    // Jar of blood
+    event.remove({ id: "necromancy:jars_of_blood" });
+    event.custom({
+        type: "tfc:barrel_instant",
+        input_item: {
+            ingredient: {
+                tag: "tfc:empty_jar_with_lid"
+            }
+        },
+        input_fluid: {
+            ingredient: {
+                fluid: "necromancy:blood"
+            },
+            amount: 100
+        },
+        output_item: {
+            item: "necromancy:jar_of_blood"
+        }
+    });
 });

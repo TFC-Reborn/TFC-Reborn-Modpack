@@ -94,7 +94,7 @@ Repository: https://github.com/Shadows-of-Fire/Apotheosis
 ---
 
 ## Immersive Engineering
-**Assets Used:** Models, textures, and structure data (modified)
+**Assets Used:** Textures, and structure data (modified)
 **Licence:** Blu's License of Common Sense  
 **Original Authors:** BluSunrize and contributors
 
@@ -105,12 +105,13 @@ Repository: https://github.com/BluSunrize/ImmersiveEngineering
 ---
 
 ## Immersive Technology
-**Assets Used:** Models, textures and structure data (modified)  
+**Assets Used:** Textures and structure data (modified)  
 **Licence:** GNU LGPL v3.0  
 **Original Authors:** Immersive Technology Team and contributors
 
 Assets derived from Immersive Technology have been modified and incorporated into custom integration content.
 
+Permissions: https://github.com/TFC-Reborn/TFC-Reborn-Modpack/blob/main/permissions/immersive_technology.png
 Repository: https://github.com/tgstyle/MCT-Immersive-Technology
 
 ---

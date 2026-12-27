@@ -254,6 +254,20 @@ ServerEvents.recipes((event) => {
             item: "buildcraftcore:gears/gear_stone"
         }
     });
+    event.custom({
+        type: "immersiveengineering:metal_press",
+        energy: 1600,
+        input: {
+            base_ingredient: {
+                tag: "bsa:rock/loose"
+            },
+            count: 4
+        },
+        mold: "immersiveengineering:mold_gear",
+        result: {
+            item: "buildcraftcore:gears/gear_stone"
+        }
+    });
 
     // Iron Gear
     event.remove({ id: "buildcraftcore:gears/gear_iron" });

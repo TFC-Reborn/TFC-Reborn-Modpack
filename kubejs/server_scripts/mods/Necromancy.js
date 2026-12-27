@@ -98,4 +98,10 @@ ServerEvents.recipes((event) => {
         N: "necromancy:bone_needle",
         L: "#forge:sheets/wrought_iron"
     });
+
+    // Blood
+    global.simpleSqueezerRecipe(event, "necromancy:brains", null, "necromancy:blood", null, 50);
+    global.simpleSqueezerRecipe(event, "necromancy:heart", null, "necromancy:blood", null, 25);
+    global.simpleSqueezerRecipe(event, "necromancy:muscle", null, "necromancy:blood", null, 25);
+    global.simpleSqueezerRecipe(event, "necromancy:lungs", null, "necromancy:blood", null, 100);
 });

@@ -420,3 +420,83 @@ global.simpleCokeOvenRecipe = function (event, input, output, creosoteAmount, du
         time: duration
     });
 };
+
+/**
+ * Registers a Squeezer recipe for both Forestry and Immersive Engineering.
+ *
+ * Supports item IDs and item tags as inputs, along with optional item and
+ * fluid outputs. Output quantities can be specified independently for each
+ * output type.
+ *
+ * Recipes are automatically generated using the appropriate JSON format
+ * for each mod.
+ *
+ * @param {Object} event - The KubeJS recipe event used to register recipes.
+ * @param {string} input - Input item ID or item tag prefixed with "#".
+ * @param {string|null} output - Output item ID, or null for no item output.
+ * @param {string|null} fluidOutput - Output fluid ID, or null for no fluid output.
+ * @param {number|null} outputAmount - Item output count. Defaults to 1 when omitted or null.
+ * @param {number|null} fluidOutputAmount - Fluid output amount in mB. Defaults to 1 when omitted or null.
+ *
+ * @example
+ * global.simpleSqueezerRecipe(event, 'necromancy:brains', null, 'necromancy:blood', null, 50);
+ */
+global.simpleSqueezerRecipe = function (event, input, output, fluidOutput, outputAmount, fluidOutputAmount) {
+    // Separate Tags
+    let ingredient = input.startsWith("#")
+        ? {
+              tag: input.substring(1)
+          }
+        : {
+              item: input
+          };
+
+    // Calculate Output Counts
+    let outputCount = outputAmount > 1 ? outputAmount : 1;
+    let forestryOutputCount = output != null ? outputCount : 0;
+    let fluidOutputCount = fluidOutputAmount > 1 ? fluidOutputAmount : 1;
+
+    // Calculate Outputs
+    let itemOut = output != null ? output : "minecraft:air";
+
+    // Forestry Squeezer
+    let forestryRecipe = {
+        type: "forestry:squeezer",
+        chance: 0.0,
+        output: {
+            Amount: fluidOutput != null ? fluidOutputCount : 0,
+            FluidName: fluidOutput != null ? fluidOutput : "minecraft:empty"
+        },
+        remnant: {
+            Count: forestryOutputCount,
+            id: itemOut
+        },
+        resources: [ingredient],
+        time: 10
+    };
+
+    event.custom(forestryRecipe);
+
+    // IE Squeezer
+    let ieRecipe = {
+        type: "immersiveengineering:squeezer",
+        energy: 6400,
+        input: ingredient
+    };
+
+    if (fluidOutput != null) {
+        ieRecipe.fluid = {
+            amount: fluidOutputCount,
+            fluid: fluidOutput
+        };
+    }
+
+    if (output != null) {
+        ieRecipe.result = {
+            item: itemOut,
+            count: outputCount
+        };
+    }
+
+    event.custom(ieRecipe);
+};

@@ -52,7 +52,7 @@ Third-party assets retain their respective copyright and licensing terms. Modifi
 ## TerraFirmaCraft
 **Assets Used:** Textures (modified)  
 **Licence:** EUPL v1.2  
-**Original Authors:** TerraFirmaCraft Team
+**Original Authors:** TerraFirmaCraft Team  
 
 Modified TerraFirmaCraft textures are included as part of the modpack's integration and progression systems.
 
@@ -63,7 +63,7 @@ Repository: https://github.com/TerraFirmaCraft/TerraFirmaCraft
 ## TFC Debark
 **Assets Used:** Textures (modified)  
 **Licence:** AFL v3.0  
-**Original Authors:** TFC Debark Team
+**Original Authors:** TFC Debark Team  
 
 Modified textures derived from TFC Debark.
 
@@ -73,7 +73,7 @@ Project Page: https://www.curseforge.com/minecraft/mc-mods/tfc-debark
 
 ## Botania
 **Assets Used:** Textures (modified)  
-**Licence:** Botania License
+**Licence:** Botania License  
 **Original Author:** Vazkii  
 
 Certain textures are modified versions of Botania assets and are used for integration purposes.

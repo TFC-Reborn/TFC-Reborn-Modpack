@@ -112,6 +112,7 @@ Repository: https://github.com/BluSunrize/ImmersiveEngineering
 Assets derived from Immersive Technology have been modified and incorporated into custom integration content.
 
 Permissions: https://github.com/TFC-Reborn/TFC-Reborn-Modpack/blob/main/permissions/immersive_technology.png
+
 Repository: https://github.com/tgstyle/MCT-Immersive-Technology
 
 ---

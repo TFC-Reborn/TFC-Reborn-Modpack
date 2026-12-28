@@ -5,7 +5,18 @@
     "tfc:hills",
     "tfc:rolling_hills",
     "tfc:lowlands",
-    "tfc:highlands"
+    "tfc:highlands",
+    "tfc:mountains",
+    "tfc:old_mountains",
+    "tfc:volcanic_mountains",
+    "tfc:oceanic_mountains",
+    "tfc:volcanic_oceanic_mountains",
+    "tfc:badlands",
+    "tfc:inverted_badlands",
+    "tfc:canyons",
+    "tfc:low_canyons",
+    "tfc:plateau",
+    "tfc:salt_marsh"
   ],
   "spawners": {
     "type": "twilightforest:kobold",

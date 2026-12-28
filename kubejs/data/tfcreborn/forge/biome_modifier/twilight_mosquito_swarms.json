@@ -2,7 +2,8 @@
   "type": "forge:add_spawns",
   "biomes": [
     "tfc:lowlands",
-    "tfc:salt_marsh"
+    "tfc:salt_marsh",
+    "tfc:tidal_flats"
   ],
   "spawners": {
     "type": "twilightforest:mosquito_swarm",

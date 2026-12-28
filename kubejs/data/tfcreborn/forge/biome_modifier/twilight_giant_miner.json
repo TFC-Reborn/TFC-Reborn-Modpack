@@ -1,7 +1,12 @@
 {
   "type": "forge:add_spawns",
   "biomes": [
-    "tfc:highlands"
+    "tfc:highlands",
+    "tfc:mountains",
+    "tfc:old_mountains",
+    "tfc:volcanic_mountains",
+    "tfc:oceanic_mountains",
+    "tfc:volcanic_oceanic_mountains"
   ],
   "spawners": {
     "type": "twilightforest:giant_miner",

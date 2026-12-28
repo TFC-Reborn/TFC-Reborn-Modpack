@@ -2,7 +2,16 @@
   "type": "forge:add_spawns",
   "biomes": [
     "tfc:plains",
-    "tfc:lowlands"
+    "tfc:lowlands",
+    "tfc:hills",
+    "tfc:rolling_hills",
+    "tfc:highlands",
+    "tfc:badlands",
+    "tfc:inverted_badlands",
+    "tfc:canyons",
+    "tfc:low_canyons",
+    "tfc:plateau",
+    "tfc:salt_marsh"
   ],
   "spawners": {
     "type": "twilightforest:swarm_spider",

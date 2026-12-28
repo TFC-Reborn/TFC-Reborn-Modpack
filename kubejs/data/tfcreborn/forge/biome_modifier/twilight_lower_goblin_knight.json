@@ -1,7 +1,19 @@
 {
   "type": "forge:add_spawns",
   "biomes": [
-    "tfc:old_mountains"
+    "tfc:old_mountains",
+    "tfc:mountains",
+    "tfc:volcanic_mountains",
+    "tfc:oceanic_mountains",
+    "tfc:volcanic_oceanic_mountains",
+    "tfc:highlands",
+    "tfc:hills",
+    "tfc:rolling_hills",
+    "tfc:plateau",
+    "tfc:canyons",
+    "tfc:low_canyons",
+    "tfc:badlands",
+    "tfc:inverted_badlands"
   ],
   "spawners": {
     "type": "twilightforest:lower_goblin_knight",

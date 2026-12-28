@@ -3,7 +3,15 @@
   "biomes": [
     "tfc:plains",
     "tfc:lowlands",
-    "tfc:highlands"
+    "tfc:highlands",
+    "tfc:hills",
+    "tfc:rolling_hills",
+    "tfc:plateau",
+    "tfc:canyons",
+    "tfc:low_canyons",
+    "tfc:badlands",
+    "tfc:inverted_badlands",
+    "tfc:salt_marsh"
   ],
   "spawners": {
     "type": "twilightforest:hedge_spider",

@@ -3,7 +3,14 @@
   "biomes": [
     "tfc:mountains",
     "tfc:old_mountains",
-    "tfc:highlands"
+    "tfc:highlands",
+    "tfc:volcanic_mountains",
+    "tfc:oceanic_mountains",
+    "tfc:volcanic_oceanic_mountains",
+    "tfc:plateau",
+    "tfc:canyons",
+    "tfc:badlands",
+    "tfc:inverted_badlands"
   ],
   "spawners": {
     "type": "twilightforest:troll",

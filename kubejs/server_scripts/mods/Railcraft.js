@@ -195,6 +195,8 @@ ServerEvents.recipes((event) => {
     event.remove({ id: "railcraft:crusher/crushing_obsidian" });
     event.remove({ id: "railcraft:crusher/crushing_crushed_obsidian" });
     event.remove({ id: "railcraft:crusher/crushing_personal_world_spike" });
+    event.remove({ id: "railcraft:bag_of_cement" });
+    event.remove({ id: "railcraft:bag_of_cement_slag" });
 
     // Locking Track Kit
     event.replaceInput(
@@ -871,58 +873,26 @@ ServerEvents.recipes((event) => {
         }
     });
 
-    // Bag of Cement
-    event.remove({ id: "railcraft:bag_of_cement" });
-    event.remove({ id: "railcraft:bag_of_cement_slag" });
-    event.shaped(Item.of("railcraft:bag_of_cement", 8), ["PGP", "CLC", "PGP"], {
-        P: "#forge:paper",
-        G: "#forge:gravel",
-        C: "#forge:clay",
-        L: "#forge:dusts/lime"
-    });
-
     // Wooden Tie
     event.remove({ id: "railcraft:wooden_tie" });
     event.remove({ id: "railcraft:wooden_tie_bottle" });
-    event.custom({
-        type: "minecraft:crafting_shaped",
-        result: {
-            item: "railcraft:wooden_tie",
-            count: 3
-        },
-        pattern: [" B ", "SSS"],
-        key: {
-            B: {
-                type: "immersiveengineering:fluid",
-                amount: 1000,
-                tag: "forge:creosote"
-            },
-            S: {
-                tag: "minecraft:wooden_slabs"
-            }
-        }
+    event.shaped(Item.of("railcraft:wooden_tie", 3), ["LLL"], {
+        L: "tfc_ie_addon:treated_wood_lumber"
     });
 
     // Stone Tie
     event.remove({ id: "railcraft:stone_tie" });
     event.custom({
-        type: "minecraft:crafting_shaped",
-        result: {
-            item: "railcraft:stone_tie"
+        type: "tfc:knapping",
+        knapping_type: "tfc:rock",
+        outside_slot_required: false,
+        pattern: ["XXXXX", "     ", "XXXXX", "     ", "XXXXX"],
+        ingredient: {
+            tag: "bsa:rock/loose"
         },
-        pattern: [" B ", "SRS"],
-        key: {
-            B: {
-                type: "immersiveengineering:fluid",
-                amount: 1000,
-                tag: "tfc:any_fresh_water"
-            },
-            S: {
-                item: "railcraft:bag_of_cement"
-            },
-            R: {
-                item: "railcraft:rebar"
-            }
+        result: {
+            item: "railcraft:stone_tie",
+            count: 2
         }
     });
 

@@ -35,5 +35,9 @@
     "block.minecraft.gray_candle": "Gray Eternal Candle",
     "block.minecraft.gray_candle_cake": "Cake with Gray Eternal Candle",
     "block.minecraft.black_candle": "Black Eternal Candle",
-    "block.minecraft.black_candle_cake": "Cake with Black Eternal Candle"
+    "block.minecraft.black_candle_cake": "Cake with Black Eternal Candle",
+    "block.minecraft.activator_rail": "Activator Track",
+    "block.minecraft.detector_rail": "Detector Track",
+    "block.minecraft.powered_rail": "Powered Track",
+    "block.minecraft.rail": "Track"
 }

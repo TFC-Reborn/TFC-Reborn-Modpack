@@ -1,3 +1,15 @@
 {
+  "block.framedblocks.framed_activator_rail_slope": "Framed Activator Track Slope",
+  "block.framedblocks.framed_detector_rail_slope": "Framed Detector Track Slope",
+  "block.framedblocks.framed_fancy_activator_rail": "Framed Fancy Activator Track",
+  "block.framedblocks.framed_fancy_activator_rail_slope": "Framed Fancy Activator Track Slope",
+  "block.framedblocks.framed_fancy_detector_rail": "Framed Fancy Detector Track",
+  "block.framedblocks.framed_fancy_detector_rail_slope": "Framed Fancy Detector Track Slope",
+  "block.framedblocks.framed_fancy_powered_rail": "Framed Fancy Powered Track",
+  "block.framedblocks.framed_fancy_powered_rail_slope": "Framed Fancy Powered Track Slope",
+  "block.framedblocks.framed_fancy_rail": "Framed Fancy Track",
+  "block.framedblocks.framed_fancy_rail_slope": "Framed Fancy Track Slope",
+  "block.framedblocks.framed_powered_rail_slope": "Framed Powered Track Slope",
+  "block.framedblocks.framed_rail_slope": "Framed Track Slope",
   "block.framedblocks.framed_torch": "Framed Eternal Torch"
 }

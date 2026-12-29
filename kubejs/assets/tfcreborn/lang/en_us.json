@@ -22,6 +22,8 @@
     "item.tfcreborn.metal.plate.red_steel": "Red Steel Plate",
     "item.tfcreborn.metal.plate.manasteel": "Manasteel Plate",
     "item.tfcreborn.metal.plate.elementium": "Elementium Plate",
+    "item.tfcreborn.metal.plate.bismuth_bronze": "Bismuth Bronze Plate",
+    "item.tfcreborn.metal.plate.black_bronze": "Black Bronze Plate",
 
     "item.tfcreborn.metal.gear.copper": "Copper Gear",
     "item.tfcreborn.metal.gear.silver": "Silver Gear",
@@ -36,6 +38,8 @@
     "item.tfcreborn.metal.gear.invar": "Invar Gear",
     "item.tfcreborn.metal.gear.electrum": "Electrum Gear",
     "item.tfcreborn.metal.gear.cast_iron": "Cast Iron Gear",
+    "item.tfcreborn.metal.gear.bismuth_bronze": "Bismuth Bronze Gear",
+    "item.tfcreborn.metal.gear.black_bronze": "Black Bronze Gear",
 
     "item.tfcreborn.metal.gear.half.copper": "Copper Gear Half",
     "item.tfcreborn.metal.gear.half.silver": "Silver Gear Half",
@@ -50,6 +54,8 @@
     "item.tfcreborn.metal.gear.half.invar": "Invar Gear Half",
     "item.tfcreborn.metal.gear.half.electrum": "Electrum Gear Half",
     "item.tfcreborn.metal.gear.half.cast_iron": "Cast Iron Gear Half",
+    "item.tfcreborn.metal.gear.half.bismuth_bronze": "Bismuth Bronze Gear Half",
+    "item.tfcreborn.metal.gear.half.black_bronze": "Black Bronze Gear Half",
 
     "item.tfcreborn.metal.nugget.copper": "Copper Nugget",
     "item.tfcreborn.metal.nugget.silver": "Silver Nugget",

@@ -84,8 +84,8 @@ ServerEvents.recipes((event) => {
     // Spectacles
     event.remove({ id: "forestry:naturalist_helmet" });
     event.shaped(Item.of("forestry:naturalist_helmet"), ["PSP", "L L"], {
-        P: "#forge:plates/bronze",
-        S: "#forge:rods/bronze",
+        P: "#forge:plates/any_bronze",
+        S: "#forge:rods/any_bronze",
         L: "tfc:lens"
     });
     tfc.heating("forestry:naturalist_helmet", 950).resultFluid(Fluid.of("tfc:metal/bronze", 250)).useDurability(true);
@@ -95,7 +95,7 @@ ServerEvents.recipes((event) => {
     event.custom({
         type: "tfc:anvil",
         input: {
-            tag: "forge:ingots/bronze"
+            tag: "forge:ingots/any_bronze"
         },
         result: {
             item: "forestry:wrench"
@@ -145,7 +145,7 @@ ServerEvents.recipes((event) => {
                     item: "forestry:circuit_board_basic"
                 },
                 P: {
-                    tag: "forge:plates/bronze"
+                    tag: "forge:plates/any_bronze"
                 }
             }
         }
@@ -174,9 +174,9 @@ ServerEvents.recipes((event) => {
     // Biogas Engine
     event.remove({ id: "forestry:engine_biogas" });
     event.shaped(Item.of("forestry:engine_biogas"), ["WWW", " C ", "GBG"], {
-        W: "#forge:plates/bronze",
+        W: "#forge:plates/any_bronze",
         C: "tfcreborn:engine_core",
-        G: "tfcreborn:metal/gear/bronze",
+        G: "#forge:gears/any_bronze",
         B: "buildcraftsilicon:redstone_chipset/red"
     });
 
@@ -243,7 +243,7 @@ ServerEvents.recipes((event) => {
     event.shaped(Item.of("forestry:centrifuge"), ["RGR", "ACA", "RGR"], {
         R: "buildcraftsilicon:redstone_chipset/iron",
         G: "#forge:glass/colorless",
-        A: "#forge:gears/bronze",
+        A: "#forge:gears/any_bronze",
         C: "forestry:sturdy_machine"
     });
 
@@ -267,7 +267,7 @@ ServerEvents.recipes((event) => {
         pattern: ["AGA", "WCW", "RGR"],
         key: {
             A: {
-                tag: "forge:gears/bronze"
+                tag: "forge:gears/any_bronze"
             },
             G: {
                 tag: "forge:glass/colorless"
@@ -334,9 +334,10 @@ ServerEvents.recipes((event) => {
 
     // Sturdy Casing
     event.remove({ id: "forestry:sturdy_machine" });
-    event.shaped(Item.of("forestry:sturdy_machine"), ["SGS", "G G", "SGS"], {
-        S: "#forge:sheets/bronze",
-        G: "#forge:gears/bronze"
+    event.shaped(Item.of("forestry:sturdy_machine"), ["GSG", "S S", "GPG"], {
+        S: "#forge:sheets/any_bronze",
+        G: "#forge:gears/any_bronze",
+        P: "create:precision_mechanism"
     });
 
     // Fertilizer
@@ -557,4 +558,13 @@ ServerEvents.recipes((event) => {
         apply_forging_bonus: false
     });
     tfc.heating("forestry:tin_chain", 230).resultFluid(Fluid.of("tfc:metal/tin", 6));
+
+    // Analyzer
+    event.remove({ id: "forestry:analyzer" });
+    event.shaped(Item.of("forestry:analyzer"), ["SAS", "G G", "SCS"], {
+        S: "#forge:sheets/tin",
+        A: "forestry:portable_alyzer",
+        G: "#forge:gears/wrought_iron",
+        C: "forestry:sturdy_machine"
+    });
 });

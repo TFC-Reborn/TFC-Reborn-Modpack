@@ -352,6 +352,16 @@ ServerEvents.tags("item", (event) => {
     event.add("forge:ingots/any_bronze", "tfc:metal/ingot/black_bronze");
     event.add("forge:ingots/any_bronze", "tfc:metal/ingot/bronze");
 
+    // Any Bronze Plates
+    event.add("forge:plates/any_bronze", "tfcreborn:metal/plate/bismuth_bronze");
+    event.add("forge:plates/any_bronze", "tfcreborn:metal/plate/black_bronze");
+    event.add("forge:plates/any_bronze", "tfcreborn:metal/plate/bronze");
+
+    // Any Bronze Gears
+    event.add("forge:gears/any_bronze", "tfcreborn:metal/gear/bismuth_bronze");
+    event.add("forge:gears/any_bronze", "tfcreborn:metal/gear/black_bronze");
+    event.add("forge:gears/any_bronze", "tfcreborn:metal/gear/bronze");
+
     // Any RF Motor
     event.add("forge:motor_rf", "rosia:motor");
     event.add("forge:motor_rf", "railcraft:charge_motor");

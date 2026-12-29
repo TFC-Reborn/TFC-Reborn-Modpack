@@ -334,7 +334,7 @@ ServerEvents.recipes((event) => {
 
     // Sturdy Casing
     event.remove({ id: "forestry:sturdy_machine" });
-    event.shaped(Item.of("forestry:sturdy_machine"), ["GSG", "S S", "GPG"], {
+    event.shaped(Item.of("forestry:sturdy_machine"), ["GSG", "SPS", "GSG"], {
         S: "#forge:sheets/any_bronze",
         G: "#forge:gears/any_bronze",
         P: "create:precision_mechanism"

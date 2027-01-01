@@ -280,6 +280,9 @@ ServerEvents.tags("item", (event) => {
     event.add("tfc:axes_that_log", "mekanismtools:refined_obsidian_axe");
     event.add("tfc:axes_that_log", "avaritia:blaze_axe");
     event.add("tfc:axes_that_log", "avaritia:crystal_axe");
+    event.add("tfc:axes_that_log", "twilightforest:ironwood_axe");
+    event.add("tfc:axes_that_log", "twilightforest:steeleaf_axe");
+    event.add("tfc:axes_that_log", "twilightforest:knightmetal_axe");
 
     // TFC Stuffed Potato Ingredients
     event.add("tfc:foods/stuffed_potato_ingredients", "#tfc:foods/dairy");
@@ -539,6 +542,9 @@ ServerEvents.tags("block", (event) => {
     event.add("mobees:hive_grounds/rocky", "#tfc:dirt");
     event.add("mobees:hive_grounds/rocky_cave_replaceable", "#tfc:rock/raw");
     event.add("mobees:hive_grounds/rocky_cave_replaceable", "#tfc:dirt");
+
+    // TFC Prospectable
+    event.add("tfc:prospectable", "twilightforest:liveroot_block");
 });
 
 ServerEvents.tags("entity_type", (event) => {

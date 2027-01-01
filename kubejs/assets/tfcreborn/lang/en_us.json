@@ -671,11 +671,13 @@
     "tfc.jei.refractory_clay_knapping": "Refractory Clay Knapping Recipe",
     "tfc.jei.lumber_knapping": "Lumber Knapping Recipe",
 
-    "jei.tfcreborn.tfc_ore_veins.category": "TFC Ore Veins",
-    "jei.tfcreborn.liquid_boiler_fuel.category": "Fluid Boiler Fuels",
     "jei.tfcreborn.solid_boiler_fuel.category": "Solid Boiler Fuels",
-    "jei.tfcreborn.liquid_boiler.heat": "Heat: %s per bucket",
     "jei.tfcreborn.solid_boiler.heat": "Heat: %s per item",
+
+    "jei.tfcreborn.liquid_boiler.heat": "Heat: %s per bucket",
+    "jei.tfcreborn.liquid_boiler_fuel.category": "Fluid Boiler Fuels",
+
+    "jei.tfcreborn.tfc_ore_veins.category": "TFC Ore Veins",
     "jei.tfcreborn.tfc_ore_veins.height": "Height:",
     "jei.tfcreborn.tfc_ore_veins.stone": "Generates In:",
     "jei.tfcreborn.tfc_ore_veins.surface_chromite": "Surface Chromite Vein",

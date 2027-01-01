@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "tfcreborn:vein/apatite"
+    "tfcreborn:vein/apatite",
+    "tfcreborn:vein/liveroot"
   ]
 }

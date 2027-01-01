@@ -1,0 +1,16 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "tfc:mountains",
+    "tfc:old_mountains",
+    "tfc:oceanic_mountains",
+    "tfc:volcanic_mountains",
+    "tfc:volcanic_oceanic_mountains"
+  ],
+  "spawners": {
+    "type": "twilightforest:yeti",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

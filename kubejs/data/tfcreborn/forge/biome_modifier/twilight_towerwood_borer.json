@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "tfc:lowlands",
+    "tfc:rolling_hills",
+    "tfc:hills",
+    "tfc:highlands"
+  ],
+  "spawners": {
+    "type": "twilightforest:towerwood_borer",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

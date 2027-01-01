@@ -39,7 +39,8 @@ LootJS.modifiers((event) => {
     }
 
     // Allows TFC ores to drop experience
-    // and be affected by fortune
+    // only when directly mined by a player,
+    // while preserving Fortune.
     for (const ores in ore_collector) {
         let collected = ore_collector[ores];
 
@@ -52,10 +53,16 @@ LootJS.modifiers((event) => {
                     p.applyOreBonus("minecraft:fortune");
                 })
                 .pool((p) => {
+                    p.matchEntity((entity) => {
+                        entity.anyType("minecraft:player");
+                    });
                     p.randomChance(0.75);
                     p.dropExperience(1);
                 })
                 .pool((p) => {
+                    p.matchEntity((entity) => {
+                        entity.anyType("minecraft:player");
+                    });
                     p.randomChance(0.25);
                     p.dropExperience(1);
                 });

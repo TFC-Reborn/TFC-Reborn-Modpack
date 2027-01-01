@@ -84,6 +84,10 @@ ServerEvents.recipes((event) => {
     event.replaceInput({ id: "twilightforest:firefly_particle_spawner" }, "minecraft:poppy", "tfc:plant/poppy");
 
     // Raw Ironwood
-    event.remove({id: "twilightforest:material/raw_ironwood"})
-    event.shapeless(Item.of("twilightforest:raw_ironwood"), ["twilightforest:liveroot", "#forge:ingots/wrought_iron", "#forge:nuggets/gold"]);
+    event.remove({ id: "twilightforest:material/raw_ironwood" });
+    event.shapeless(Item.of("twilightforest:raw_ironwood"), [
+        "twilightforest:liveroot",
+        "#forge:ingots/wrought_iron",
+        "#forge:nuggets/gold"
+    ]);
 });

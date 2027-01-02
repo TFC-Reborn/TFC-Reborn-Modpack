@@ -68,6 +68,9 @@
     "locomotive": true,
     "switch_track": true
   },
+  "tfcreborn": {
+    "miner_status": true
+  },
   "tfcgroomer": {
     "grooming_station": true
   },

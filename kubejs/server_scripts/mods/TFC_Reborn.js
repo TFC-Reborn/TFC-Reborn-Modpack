@@ -1227,7 +1227,7 @@ ServerEvents.recipes((event) => {
         },
         tier: 2,
         rules: ["upset_third_last", "draw_second_last", "punch_last"],
-        apply_forging_bonus: false
+        apply_forging_bonus: true
     });
 
     // Wrought Iron Ore Drill
@@ -1241,7 +1241,7 @@ ServerEvents.recipes((event) => {
         },
         tier: 2,
         rules: ["upset_third_last", "draw_second_last", "punch_last"],
-        apply_forging_bonus: false
+        apply_forging_bonus: true
     });
 
     // Steel Ore Drill
@@ -1255,7 +1255,7 @@ ServerEvents.recipes((event) => {
         },
         tier: 2,
         rules: ["upset_third_last", "draw_second_last", "punch_last"],
-        apply_forging_bonus: false
+        apply_forging_bonus: true
     });
 
     // Black Steel Ore Drill
@@ -1269,14 +1269,14 @@ ServerEvents.recipes((event) => {
         },
         tier: 2,
         rules: ["upset_third_last", "draw_second_last", "punch_last"],
-        apply_forging_bonus: false
+        apply_forging_bonus: true
     });
 
     // Steam Ore Miner
     event.shaped(Item.of("tfcreborn:steam_ore_miner"), ["SGS", "DBD", "SGS"], {
         S: "#forge:sheets/bronze",
         G: "#forge:rods/bronze",
-        D: "#forge:ore_drills/bronze",
+        D: "#forge:gears/bronze",
         B: "#forge:storage_blocks/bronze"
     });
 
@@ -1304,7 +1304,7 @@ ServerEvents.recipes((event) => {
                     tag: "forge:rods/wrought_iron"
                 },
                 D: {
-                    tag: "forge:ore_drills/wrought_iron"
+                    tag: "forge:gears/wrought_iron"
                 },
                 B: {
                     tag: "forge:storage_blocks/wrought_iron"
@@ -1340,7 +1340,7 @@ ServerEvents.recipes((event) => {
                     tag: "forge:rods/steel"
                 },
                 D: {
-                    tag: "forge:ore_drills/steel"
+                    tag: "forge:gears/steel"
                 },
                 B: {
                     tag: "forge:storage_blocks/steel"
@@ -1376,7 +1376,7 @@ ServerEvents.recipes((event) => {
                     tag: "forge:rods/black_steel"
                 },
                 D: {
-                    tag: "forge:ore_drills/black_steel"
+                    tag: "forge:gears/black_steel"
                 },
                 B: {
                     tag: "forge:storage_blocks/black_steel"

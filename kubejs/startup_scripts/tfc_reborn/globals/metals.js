@@ -1236,8 +1236,8 @@ global.metals = {
 
         nugget: null,
         plate: "tfcreborn:metal/plate/black_steel",
-        gear: null,
-        gear_half: null,
+        gear: "tfcreborn:metal/gear/black_steel",
+        gear_half: "tfcreborn:metal/gear/half/black_steel",
         wire: null,
         rod: "tfc:metal/rod/black_steel",
         dust: null,

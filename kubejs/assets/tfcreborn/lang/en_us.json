@@ -146,6 +146,13 @@
     "item.tfcreborn.metal.unfinished_crowbar.steel": "Steel Unfinished Crowbar",
     "item.tfcreborn.metal.unfinished_crowbar.diamond": "Diamond Unfinished Crowbar",
 
+    "item.tfcreborn.metal.unfinished_lamp.gold": "Gold Unfinished Lamp",
+
+    "item.tfcreborn.metal.ore_drill.bronze": "Bronze Ore Drill",
+    "item.tfcreborn.metal.ore_drill.wrought_iron": "Wrought Iron Ore Drill",
+    "item.tfcreborn.metal.ore_drill.steel": "Steel Ore Drill",
+    "item.tfcreborn.metal.ore_drill.black_steel": "Black Steel Ore Drill",
+
     "item.tfcreborn.coal_coke": "Coal Coke",
     "item.tfcreborn.iron_sawblade": "Iron Sawblade",
     "item.tfcreborn.elytra.left_wing": "Left Elytra Wing",

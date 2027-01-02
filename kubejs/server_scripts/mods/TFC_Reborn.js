@@ -48,6 +48,12 @@ TFCEvents.data((event) => {
     event.itemHeat("tfcreborn:metal/grafter_head/bronze", 2.857, 570, 760);
     event.itemSize("tfcreborn:metal/grafter_head/bronze", "small", "light");
 
+    // Ore Drills
+    event.itemSize("tfcreborn:metal/ore_drill/bronze", "large", "heavy");
+    event.itemSize("tfcreborn:metal/ore_drill/wrought_iron", "large", "heavy");
+    event.itemSize("tfcreborn:metal/ore_drill/steel", "large", "heavy");
+    event.itemSize("tfcreborn:metal/ore_drill/black_steel", "large", "heavy");
+
     // Unfinished Lamps
     event.itemHeat("tfcreborn:metal/unfinished_lamp/gold", 1.667, 636, 848);
 
@@ -71,6 +77,12 @@ TFCEvents.data((event) => {
 
     // Block of Coal Coke
     event.fuel("tfcreborn:coal_coke_block", 1550, 19800, null);
+
+    // Ore Miners
+    event.itemSize("tfcreborn:steam_ore_miner", "large", "very_heavy");
+    event.itemSize("tfcreborn:electric_ore_miner", "large", "very_heavy");
+    event.itemSize("tfcreborn:advanced_electric_ore_miner", "large", "very_heavy");
+    event.itemSize("tfcreborn:elite_electric_ore_miner", "large", "very_heavy");
 
     // Refractory Clay Knapping
     event.knappingType(
@@ -1203,4 +1215,176 @@ ServerEvents.recipes((event) => {
         apply_forging_bonus: false
     });
     tfc.heating("tfcreborn:metal/unfinished_lamp/gold", 1060).resultFluid(Fluid.of("tfc:metal/gold", 100));
+
+    // Bronze Ore Drill
+    event.custom({
+        type: "tfc:anvil",
+        input: {
+            tag: "forge:double_ingots/bronze"
+        },
+        result: {
+            item: "tfcreborn:metal/ore_drill/bronze"
+        },
+        tier: 2,
+        rules: ["upset_third_last", "draw_second_last", "punch_last"],
+        apply_forging_bonus: false
+    });
+
+    // Wrought Iron Ore Drill
+    event.custom({
+        type: "tfc:anvil",
+        input: {
+            tag: "forge:double_ingots/wrought_iron"
+        },
+        result: {
+            item: "tfcreborn:metal/ore_drill/wrought_iron"
+        },
+        tier: 2,
+        rules: ["upset_third_last", "draw_second_last", "punch_last"],
+        apply_forging_bonus: false
+    });
+
+    // Steel Ore Drill
+    event.custom({
+        type: "tfc:anvil",
+        input: {
+            tag: "forge:double_ingots/steel"
+        },
+        result: {
+            item: "tfcreborn:metal/ore_drill/steel"
+        },
+        tier: 2,
+        rules: ["upset_third_last", "draw_second_last", "punch_last"],
+        apply_forging_bonus: false
+    });
+
+    // Black Steel Ore Drill
+    event.custom({
+        type: "tfc:anvil",
+        input: {
+            tag: "forge:double_ingots/black_steel"
+        },
+        result: {
+            item: "tfcreborn:metal/ore_drill/black_steel"
+        },
+        tier: 2,
+        rules: ["upset_third_last", "draw_second_last", "punch_last"],
+        apply_forging_bonus: false
+    });
+
+    // Steam Ore Miner
+    event.shaped(Item.of("tfcreborn:steam_ore_miner"), ["SGS", "DBD", "SGS"], {
+        S: "#forge:sheets/bronze",
+        G: "#forge:rods/bronze",
+        D: "#forge:ore_drills/bronze",
+        B: "#forge:storage_blocks/bronze"
+    });
+
+    // Wrought Iron Ore Miner
+    event.custom({
+        type: "forestry:carpenter",
+        box: {
+            item: "buildcraftsilicon:redstone_chipset/iron"
+        },
+        time: 100,
+        liquid: {
+            Amount: 1000,
+            FluidName: "forestry:seed_oil"
+        },
+        recipe: {
+            type: "minecraft:crafting_shaped",
+            category: "equipment",
+            show_notification: true,
+            pattern: ["SGS", "DBD", "SGS"],
+            key: {
+                S: {
+                    tag: "forge:sheets/wrought_iron"
+                },
+                G: {
+                    tag: "forge:rods/wrought_iron"
+                },
+                D: {
+                    tag: "forge:ore_drills/wrought_iron"
+                },
+                B: {
+                    tag: "forge:storage_blocks/wrought_iron"
+                }
+            },
+            result: {
+                item: "tfcreborn:electric_ore_miner"
+            }
+        }
+    });
+
+    // Advanced Electric Ore Miner
+    event.custom({
+        type: "forestry:carpenter",
+        box: {
+            item: "buildcraftsilicon:redstone_chipset/gold"
+        },
+        time: 100,
+        liquid: {
+            Amount: 1000,
+            FluidName: "forestry:seed_oil"
+        },
+        recipe: {
+            type: "minecraft:crafting_shaped",
+            category: "equipment",
+            show_notification: true,
+            pattern: ["SGS", "DBD", "SGS"],
+            key: {
+                S: {
+                    tag: "forge:sheets/steel"
+                },
+                G: {
+                    tag: "forge:rods/steel"
+                },
+                D: {
+                    tag: "forge:ore_drills/steel"
+                },
+                B: {
+                    tag: "forge:storage_blocks/steel"
+                }
+            },
+            result: {
+                item: "tfcreborn:advanced_electric_ore_miner"
+            }
+        }
+    });
+
+    // Elite Electric Ore Miner
+    event.custom({
+        type: "forestry:carpenter",
+        box: {
+            item: "buildcraftsilicon:redstone_chipset/diamond"
+        },
+        time: 100,
+        liquid: {
+            Amount: 1000,
+            FluidName: "forestry:seed_oil"
+        },
+        recipe: {
+            type: "minecraft:crafting_shaped",
+            category: "equipment",
+            show_notification: true,
+            pattern: ["SGS", "DBD", "SGS"],
+            key: {
+                S: {
+                    tag: "forge:sheets/black_steel"
+                },
+                G: {
+                    tag: "forge:rods/black_steel"
+                },
+                D: {
+                    tag: "forge:ore_drills/black_steel"
+                },
+                B: {
+                    tag: "forge:storage_blocks/black_steel"
+                }
+            },
+            result: {
+                item: "tfcreborn:elite_electric_ore_miner"
+            }
+        }
+    });
 });

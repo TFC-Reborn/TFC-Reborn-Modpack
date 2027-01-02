@@ -263,4 +263,36 @@ StartupEvents.registry("item", (event) => {
         .create("tfcreborn:hv_capacitor_bank")
         .texture("tfcreborn:item/hv_capacitor_bank")
         .translationKey("tfcreborn:item/hv_capacitor_bank");
+
+    // Bronze Ore Drill
+    event
+        .create("tfcreborn:metal/ore_drill/bronze")
+        .texture("tfcreborn:item/metal/ore_drill/bronze")
+        .translationKey("tfcreborn:item/metal/ore_drill/bronze")
+        .tag("forge:ore_drills")
+        .tag("forge:ore_drills/bronze");
+
+    // Wrought Iron Ore Drill
+    event
+        .create("tfcreborn:metal/ore_drill/wrought_iron")
+        .texture("tfcreborn:item/metal/ore_drill/wrought_iron")
+        .translationKey("tfcreborn:item/metal/ore_drill/wrought_iron")
+        .tag("forge:ore_drills")
+        .tag("forge:ore_drills/wrought_iron");
+
+    // Steel Ore Drill
+    event
+        .create("tfcreborn:metal/ore_drill/steel")
+        .texture("tfcreborn:item/metal/ore_drill/steel")
+        .translationKey("tfcreborn:item/metal/ore_drill/steel")
+        .tag("forge:ore_drills")
+        .tag("forge:ore_drills/steel");
+
+    // Black Steel Ore Drill
+    event
+        .create("tfcreborn:metal/ore_drill/black_steel")
+        .texture("tfcreborn:item/metal/ore_drill/black_steel")
+        .translationKey("tfcreborn:item/metal/ore_drill/black_steel")
+        .tag("forge:ore_drills")
+        .tag("forge:ore_drills/black_steel");
 });
